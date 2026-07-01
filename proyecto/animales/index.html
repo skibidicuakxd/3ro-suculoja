@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FaunaPedia - Enciclopedia Visual del Reino Animal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <span class="badge">Biodiversidad de la Tierra</span>
+            <h1>Reino <span>Animal</span></h1>
+            <p>Explora y descubre información fascinante sobre las aves, mamíferos, reptiles y peces que comparten
+                nuestro planeta. Una biblioteca visual simple, llamativa y educativa.</p>
+        </div>
+    </header>
+
+    <!-- Buscador Integrado -->
+    <div class="search-container">
+        <div class="search-wrapper">
+            <span class="search-icon">🔍</span>
+            <input type="text" id="searchInput" placeholder="Busca un animal (ej. León, Colibrí, Tiburón)...">
+            <button type="button" class="search-btn" id="searchBtn">Buscar</button>
+        </div>
+    </div>
+
+    <!-- Navegación por Categorías (Pestañas) -->
+    <nav class="main-nav" id="mainNav">
+        <button type="button" class="tab-btn active" data-category="aves">
+            <span class="tab-icon">🦅</span> Aves
+        </button>
+        <button type="button" class="tab-btn" data-category="mamiferos">
+            <span class="tab-icon">🦁</span> Mamíferos
+        </button>
+        <button type="button" class="tab-btn" data-category="reptiles">
+            <span class="tab-icon">🐢</span> Reptiles
+        </button>
+        <button type="button" class="tab-btn" data-category="peces">
+            <span class="tab-icon">🐟</span> Peces
+        </button>
+    </nav>
+
+    <!-- Contenido Principal -->
+    <main class="category-container">
+
+        <!-- Contenedor para mostrar cuando se busca globalmente -->
+        <div id="searchResultsSection" class="category-section">
+            <div class="category-header">
+                <h2>Resultados de Búsqueda</h2>
+                <p>Mostrando los animales que coinciden con tu búsqueda</p>
+            </div>
+            <div class="cards-grid" id="searchResultsGrid">
+                <!-- Tarjetas filtradas dinámicamente aparecerán aquí -->
+            </div>
+        </div>
+
+        <!-- Mensaje de no resultados -->
+        <div id="noResultsMessage" class="no-results">
+            <span class="no-results-icon">🍃</span>
+            <h3>No se encontraron animales</h3>
+            <p>Intenta buscar con otros términos o explora las categorías principales.</p>
+        </div>
+
+        <!-- Sección: Aves -->
+        <section id="aves" class="category-section active">
+            <div class="category-header">
+                <h2>Aves</h2>
+                <p>Vertebrados de sangre caliente caracterizados por tener plumas, pico sin dientes y extremidades
+                    anteriores modificadas en alas.</p>
+            </div>
+            <div class="cards-grid">
+                <!-- Colibrí -->
+                <article class="animal-card" data-name="colibri colibrí hummingbird">
+                    <div class="card-image-wrapper">
+                        <img class="card-image" src="images/colibri.png" alt="Colibrí">
+                        <span class="card-category-badge">Ave</span>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3>Colibrí</h3>
+                            <span class="scientific-name">Trochilidae</span>
+                        </div>
+                        <p class="card-description">Son conocidos por ser las aves más pequeñas del mundo. Tienen la
+                            asombrosa capacidad de aletear hasta 80 veces por segundo, lo que les permite suspenderse en
+                            el aire y volar hacia atrás.</p>
+                        <div class="fact-sheet">
+                            <h4 class="fact-title">📋 Ficha Técnica</h4>
+                            <div class="fact-grid">
+                                <div class="fact-item">
+                                    <span class="fact-label">Peso</span>
+                                    <span class="fact-value">2 - 20 gramos</span>
+                                </div>
+                                <div class="fact-item">
+                                    <span class="fact-label">Hábitat</span>
+                                    <span class="fact-value">Bosques y jardines</span>
+                                </div>
+                                <div class="fact-item">
+                                    <span class="fact-label">Alimentación</span>
+                                    <span class="fact-value">Néctar y pequeños insectos</span>
+                                </div>
+                                <div class="fact-item">
+                                    <span class="fact-label">Esperanza de Vida</span>
+                                    <span class="fact-value">3 - 5 años</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Águila Real -->s
+                <article class="animal-card" data-name="aguila real águila eagle">
+                    <div class="card-image-wrapper">
+                        <img class="card-image" src="images/aguila.png" alt="Águila Real">
+                        <span class="card-category-badge">Ave</span>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3>Águila Real</h3>
+                            <span class="scientific-name">Aquila chrysaetos</span>
+                        </div>
+                        <p class="card-description">Una de las aves de presa más conocidas y ampliamente
+                            distribuidas de la Tierra. Tienen garras extremadamente fuertes y una vista excepcional
+                            que les permite detectar presas a gran distancia.</p>
+                        <div class="fact-sheet">
+                            <h4 class="fact-title">📋 Ficha Técnica</h4>
+                            <div class="fact-grid">
+                                <div class="fact-item">
+                                    <span class="fact-label">Peso</span>
+                                    <span class="fact-value">3 - 6.5 kg</span>
+                                </div>
+                                <div class="fact-item">
+                                    <span class="fact-label">Hábitat</span>
+                                    <span class="fact-value">Zonas montañosas y valles</span>
+                                </div>
+                                <div class="fact-item">
+                                    <span class="fact-label">Alimentación</span>
+                                    <span class="fact-value">Mamíferos pequeños y aves</span>
+                                </div>
+                                <div class="fact-item">
+                                    <span class="fact-label">Esperanza de Vida</span>
+                                    <span class="fact-value">15 - 20 años</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Sección: Mamíferos -->
+        <section id="mamiferos" class="category-section">
+            <div class="category-header">
+                <h2>Mamíferos</h2>
+                <p>Animales vertebrados de sangre caliente que se caracterizan por la presencia de glándulas mamarias y
+                    pelo en su cuerpo.</p>
+            </div>
+            <div class="cards-grid">
+                <!-- León -->
+                <article class="animal-card" data-name="leon león lion">
+                    <div class="card-image-wrapper">
+                        <img class="card-image" src="images/leon.png" alt="León">
+                        <span class="card-category-badge">Mamífero</span>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3>León</h3>
+                            <span class="scientific-name">Panthera leo</span>
+                        </div>
+                        <p class="card-description">Conocido tradicionalmente como el "rey de la selva". Es un gran
+                            felino carnívoro que habita principalmente en las sabanas africanas. A diferencia de otros
+                            felinos, son animales sumamente sociales que viven en manadas.</p>
+                        <div class="fact-sheet">
+                            <h4 class="fact-title">📋 Ficha Técnica</h4>
+                            <div class="fact-grid">
+                                <div class="fact-item">
+                                    <span class="fact-label">Peso</span>
+                                    <span class="fact-value">130 - 250 kg</span>
+                                </div>
+                                <div class="fact-item">
+                                    <span class="fact-label">Hábitat</span>
+                                    <span class="fact-value">Sabanas y pastizales</span>
+                                </div>
+                                <div class="fact-item">
+                                    <span class="fact-label">Alimentación</span>
+                                    <span class="fact-value">Carnívoro (Cebras, ñus...)</span>
+                                </div>
+                                <div class="fact-item">
+                                    <span class="fact-label">Esperanza de Vida</span>
+                                    <span class="fact-value">10 - 14 años</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Ballena Azul -->
+                <article class="animal-card" data-name="ballena azul whale blue">
+                    <div class="card-image-wrapper">
+                        <img class="card-image" src="images/ballena.png" alt="Ballena Azul">
+                        <span class="card-category-badge">Mamífero</span>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3>Ballena Azul</h3>
+                            <span class="scientific-name">Balaenoptera musculus</span>
+                        </div>
+                        <p class="card-description">Es el animal más grande que se conozca que haya poblado la Tierra.
+                            Este majestuoso mamífero marino se alimenta casi exclusivamente de kril, filtrando toneladas
+                            de agua diariamente.</p>
+                        <div class="fact-sheet">
+                            <h4 class="fact-title">📋 Ficha Técnica</h4>
+                            <div class="fact-grid">
+                                <div class="fact-item">
+                                    <span class="fact-label">Peso</span>
+                                    <span class="fact-value">Hasta 190 toneladas</span>
+                                </div>
+                                <div class="fact-item">
+                                    <span class="fact-label">Hábitat</span>
+                                    <span class="fact-value">Océanos de todo el mundo</span>
+                                </div>
+                                <div class="fact-item">
+                                    <span class="fact-label">Alimentación</span>
+                                    <span class="fact-value">Kril (pequeños crustáceos)</span>
+                                </div>
+                                <div class="fact-item">
+                                    <span class="fact-label">Esperanza de Vida</span>
+                                    <span class="fact-value">80 - 90 años</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Sección: Reptiles -->
+        <section id="reptiles" class="category-section">
+            <div class="category-header">
+                <h2>Reptiles</h2>
+                <p>Vertebrados de sangre fría terrestres o acuáticos cubiertos por escamas de queratina, con respiración
+                    pulmonar.</p>
+            </div>
+            <div class="cards-grid">
+                <!-- Camaleón -->
+                <article class="animal-card" data-name="camaleon camaleón chameleon">
+                    <div class="card-image-wrapper">
+                        <img class="card-image" src="images/camaleon.png" alt="Camaleón">
+                        <span class="card-category-badge">Reptil</span>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3>Camaleón</h3>
+                            <span class="scientific-name">Chamaeleonidae</span>
+                        </div>
+                        <p class="card-description">Famosos por su extraordinaria habilidad para cambiar de color y
+                            mimetizarse, sus ojos que se mueven de manera independiente y su lengua extremadamente larga
+                            y pegajosa para atrapar insectos.</p>
+                        <div class="fact-sheet">
+                            <h4 class="fact-title">📋 Ficha Técnica</h4>
+                            <div class="fact-grid">
+                                <div class="fact-item">
+                                    <span class="fact-label">Peso</span>
+                                    <span class="fact-value">30 - 500 gramos</span>
+                                </div>
+                                <div class="fact-item">
+                                    <span class="fact-label">Hábitat</span>
+                                    <span class="fact-value">Selvas y desiertos</span>
+                                </div>
+                                <div class="fact-item">
+                                    <span class="fact-label">Alimentación</span>
+                                    <span class="fact-value">Insectos y pequeños artrópodos</span>
+                                </div>
+                                <div class="fact-item">
+                                    <span class="fact-label">Esperanza de Vida</span>
+                                    <span class="fact-value">3 - 10 años</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Tortuga Marina -->
+                <article class="animal-card" data-name="tortuga marina sea turtle">
+                    <div class="card-image-wrapper">
+                        <img class="card-image" src="images/tortuga.png" alt="Tortuga Marina">
+                        <span class="card-category-badge">Reptil</span>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3>Tortuga Marina</h3>
+                            <span class="scientific-name">Chelonioidea</span>
+                        </div>
+                        <p class="card-description">Reptiles adaptados para la vida en el océano con aletas en lugar de
+                            patas. Realizan largas migraciones cruzando océanos enteros para anidar en las mismas playas
+                            donde nacieron.</p>
+                        <div class="fact-sheet">
+                            <h4 class="fact-title">📋 Ficha Técnica</h4>
+                            <div class="fact-grid">
+                                <div class="fact-item">
+                                    <span class="fact-label">Peso</span>
+                                    <span class="fact-value">35 - 700 kg (varía)</span>
+                                </div>
+                                <div class="fact-item">
+                                    <span class="fact-label">Hábitat</span>
+                                    <span class="fact-value">Mares cálidos y templados</span>
+                                </div>
+                                <div class="fact-item">
+                                    <span class="fact-label">Alimentación</span>
+                                    <span class="fact-value">Medusas, algas y cangrejos</span>
+                                </div>
+                                <div class="fact-item">
+                                    <span class="fact-label">Esperanza de Vida</span>
+                                    <span class="fact-value">50 - 80 años</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Sección: Peces -->
+        <section id="peces" class="category-section">
+            <div class="category-header">
+                <h2>Peces</h2>
+                <p>Vertebrados acuáticos de sangre fría que respiran por branquias, provistos de aletas y generalmente
+                    cubiertos de escamas.</p>
+            </div>
+            <div class="cards-grid">
+                <!-- Pez Payaso -->
+                <article class="animal-card" data-name="pez payaso clownfish">
+                    <div class="card-image-wrapper">
+                        <img class="card-image" src="images/pez_payaso.png" alt="Pez Payaso">
+                        <span class="card-category-badge">Pez</span>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3>Pez Payaso</h3>
+                            <span class="scientific-name">Amphiprioninae</span>
+                        </div>
+                        <p class="card-description">Conocidos por sus colores brillantes naranja y blanco, tienen una
+                            relación de mutualismo con las anémonas de mar. Son inmunes al veneno de los tentáculos de
+                            la anémona, que los protege de depredadores.</p>
+                        <div class="fact-sheet">
+                            <h4 class="fact-title">📋 Ficha Técnica</h4>
+                            <div class="fact-grid">
+                                <div class="fact-item">
+                                    <span class="fact-label">Peso</span>
+                                    <span class="fact-value">30 - 50 gramos</span>
+                                </div>
+                                <div class="fact-item">
+                                    <span class="fact-label">Hábitat</span>
+                                    <span class="fact-value">Arrecifes de coral</span>
+                                </div>
+                                <div class="fact-item">
+                                    <span class="fact-label">Alimentación</span>
+                                    <span class="fact-value">Algas y pequeños zooplancton</span>
+                                </div>
+                                <div class="fact-item">
+                                    <span class="fact-label">Esperanza de Vida</span>
+                                    <span class="fact-value">6 - 10 años</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Tiburón Blanco -->
+                <article class="animal-card" data-name="tiburon blanco shark great white tiburón">
+                    <div class="card-image-wrapper">
+                        <img class="card-image"
+                            src="https://images.unsplash.com/photo-1560275669-46c5a88d6a4c?auto=format&fit=crop&w=600&q=80"
+                            alt="Tiburón Blanco">
+                        <span class="card-category-badge">Pez</span>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3>Tiburón Blanco</h3>
+                            <span class="scientific-name">Carcharodon carcharias</span>
+                        </div>
+                        <p class="card-description">Uno de los depredadores marinos más formidables del océano. Tienen
+                            un esqueleto cartilaginoso y cientos de dientes aserrados dispuestos en varias filas que se
+                            reemplazan constantemente.</p>
+                        <div class="fact-sheet">
+                            <h4 class="fact-title">📋 Ficha Técnica</h4>
+                            <div class="fact-grid">
+                                <div class="fact-item">
+                                    <span class="fact-label">Peso</span>
+                                    <span class="fact-value">680 - 1,100 kg</span>
+                                </div>
+                                <div class="fact-item">
+                                    <span class="fact-label">Hábitat</span>
+                                    <span class="fact-value">Aguas costeras templadas</span>
+                                </div>
+                                <div class="fact-item">
+                                    <span class="fact-label">Alimentación</span>
+                                    <span class="fact-value">Focas, peces y leones marinos</span>
+                                </div>
+                                <div class="fact-item">
+                                    <span class="fact-label">Esperanza de Vida</span>
+                                    <span class="fact-value">30 - 70 años</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-logo">Fauna<span>Pedia</span></div>
+        <p>Una biblioteca interactiva sobre el fascinante reino animal. Creado con ❤️ para los amantes de la naturaleza.
+        </p>
+        <p>&copy; 2026 FaunaPedia. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- Lógica de Pestañas e Interacciones -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const tabs = document.querySelectorAll('.tab-btn');
+            const sections = document.querySelectorAll('.category-section:not(#searchResultsSection)');
+            const searchInput = document.getElementById('searchInput');
+            const searchBtn = document.getElementById('searchBtn');
+            const mainNav = document.getElementById('mainNav');
+
+            const searchResultsSection = document.getElementById('searchResultsSection');
+            const searchResultsGrid = document.getElementById('searchResultsGrid');
+            const noResultsMessage = document.getElementById('noResultsMessage');
+
+            // Obtener todas las tarjetas clonables originales
+            const allCards = Array.from(document.querySelectorAll('.animal-card'));
+
+            // Manejador de cambio de pestaña
+            tabs.forEach(tab => {
+                tab.addEventListener('click', () => {
+                    // Limpiar buscador si se hace clic en una pestaña
+                    searchInput.value = '';
+                    searchResultsSection.classList.remove('active');
+                    noResultsMessage.style.display = 'none';
+                    mainNav.style.display = 'flex';
+
+                    // Quitar active de todas las pestañas y secciones
+                    tabs.forEach(t => t.classList.remove('active'));
+                    sections.forEach(s => s.classList.remove('active'));
+
+                    // Agregar active a la pestaña seleccionada y su sección
+                    tab.classList.add('active');
+                    const category = tab.getAttribute('data-category');
+                    document.getElementById(category).classList.add('active');
+
+                    // Asegurar que las tarjetas dentro de la sección activa estén visibles
+                    document.querySelectorAll(`#${category} .animal-card`).forEach(card => {
+                        card.style.display = 'flex';
+                    });
+                });
+            });
+
+            // Función para filtrar y buscar animales en tiempo real
+            function performSearch() {
+                const query = searchInput.value.toLowerCase().trim();
+
+                if (query === '') {
+                    // Si no hay búsqueda, restauramos la pestaña activa original
+                    searchResultsSection.classList.remove('active');
+                    noResultsMessage.style.display = 'none';
+                    mainNav.style.display = 'flex';
+
+                    // Reactivar sección de la pestaña actualmente activa
+                    const activeTab = document.querySelector('.tab-btn.active');
+                    if (activeTab) {
+                        const activeCategory = activeTab.getAttribute('data-category');
+                        sections.forEach(s => s.classList.remove('active'));
+                        document.getElementById(activeCategory).classList.add('active');
+
+                        // Mostrar todas las tarjetas de la sección activa
+                        document.querySelectorAll(`#${activeCategory} .animal-card`).forEach(card => {
+                            card.style.display = 'flex';
+                        });
+                    }
+                    return;
+                }
+
+                // Ocultar todas las categorías normales y la navegación
+                sections.forEach(s => s.classList.remove('active'));
+
+                // Limpiar la grilla de resultados
+                searchResultsGrid.innerHTML = '';
+
+                // Filtrar las tarjetas que coincidan con la búsqueda
+                const matchedCards = allCards.filter(card => {
+                    const searchData = card.getAttribute('data-name').toLowerCase();
+                    return searchData.includes(query);
+                });
+
+                if (matchedCards.length > 0) {
+                    noResultsMessage.style.display = 'none';
+                    searchResultsSection.classList.add('active');
+
+                    // Clonar y añadir las tarjetas coincidentes a la grilla de resultados
+                    matchedCards.forEach(card => {
+                        const clone = card.cloneNode(true);
+                        clone.style.display = 'flex';
+                        searchResultsGrid.appendChild(clone);
+                    });
+                } else {
+                    searchResultsSection.classList.remove('active');
+                    noResultsMessage.style.display = 'block';
+                }
+            }
+
+            // Eventos del buscador
+            searchInput.addEventListener('input', performSearch);
+            searchBtn.addEventListener('click', performSearch);
+        });
+    </script>
+</body>
+
+</html>

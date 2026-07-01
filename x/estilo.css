@@ -1,0 +1,156 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(120deg, #f0f0f0, #e6e6e6);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(10px);
+    color: white;
+    padding: 15px 40px;
+    position: sticky;
+    top: 0;
+}
+
+
+header h2 {
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+
+nav a,
+header div a {
+    color: white;
+    margin: 0 89px;
+    text-decoration: none;
+    font-weight: 500;
+    position: relative;
+    border: 2px solid white;
+    padding: 0.3rem 1rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    display: inline-block;
+    margin-bottom: 1rem;
+}
+
+.card-image {
+    display: flex;
+    justify-content: center;
+    margin-top: 1rem;
+    margin-left: 300px;
+    width: 30%;
+    height: 30%;
+}
+
+.carrusel {
+    width: 650px;
+    height: 350px;
+    margin: 40px auto;
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+
+.carrusel input {
+    display: none;
+}
+
+
+.imagenes {
+    width: 400%;
+    height: 100%;
+    display: flex;
+    transition: 0.5s;
+}
+
+
+.imagen {
+    width: 25%;
+}
+
+
+.imagen img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+
+
+/* Movimiento */
+
+#slide1:checked~.imagenes {
+    transform: translateX(0%);
+}
+
+#slide2:checked~.imagenes {
+    transform: translateX(-25%);
+}
+
+#slide3:checked~.imagenes {
+    transform: translateX(-50%);
+}
+
+#slide4:checked~.imagenes {
+    transform: translateX(-75%);
+}
+
+
+
+/* Flechas */
+
+.flecha label {
+    position: absolute;
+    top: 45%;
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    font-size: 35px;
+    padding: 10px 18px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+
+.flecha label:first-child {
+    left: 15px;
+}
+
+
+.flecha label:last-child {
+    right: 15px;
+}
+
+
+
+/* Mostrar solo las flechas de la imagen actual */
+
+.flecha {
+    display: none;
+}
+
+
+#slide1:checked~.flechas .slide1 {
+    display: block;
+}
+
+#slide2:checked~.flechas .slide2 {
+    display: block;
+}
+
+#slide3:checked~.flechas .slide3 {
+    display: block;
+}
+
+#slide4:checked~.flechas .slide4 {
+    display: block;
+}
